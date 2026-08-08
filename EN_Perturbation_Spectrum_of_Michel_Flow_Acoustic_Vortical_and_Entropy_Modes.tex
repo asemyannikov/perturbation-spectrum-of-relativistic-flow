@@ -86,7 +86,7 @@
 
             A smooth transition through the sonic point requires the numerator and denominator of $\mathrm{d}\upsilon/\mathrm{d}r$ to vanish simultaneously at a single radius $r=r_{\mathrm{c}}$, yielding the critical-point conditions
             \begin{equation}
-                \upsilon_{\mathrm{c}}^{2}=\frac{1}{4r_{\mathrm{c}}}, \qquad a_{\mathrm{c}}^{2}= \frac{1}{4r_{\mathrm{c}}-3}= \frac{\upsilon_{\mathrm{c}}^{2}}{1-3\upsilon_{\mathrm{c}}^{2}}.
+                \upsilon_{\mathrm{c}}^{2}=\frac{1}{4r_{\mathrm{c}}}, \qquad a_{\mathrm{c}}^{2}= \frac{\upsilon_{\mathrm{c}}^{2}}{1-3\upsilon_{\mathrm{c}}^{2}}.
                 \label{eq:sonic-conditions}
             \end{equation}
             Linear acoustic disturbances of this flow propagate on an effective acoustic geometry~\cite{SemyannikovAV_AcousticGeometryAndSoundRayDynamics_2026,VisserM_AcousticBlackHolesHorizonsErgospheresAndHawkingRadiation_1998,BilicN_RelativisticAcousticGeometry_1999} rather than on the Schwarzschild metric. The contravariant core of this geometry is given by
@@ -460,7 +460,7 @@
             \end{equation}
             Because the effective potential is real, Eq.~\eqref{eq:schrodinger-equation} implies conservation of flux. The associated Wronskian
             \begin{equation}
-                \mathcal{W} = \frac{1}{2i} \left( X^{*}\frac{\mathrm{d}X}{\mathrm{d}r_{*}} - X\frac{\mathrm{d}X^{*}}{\mathrm{d}r_{*}} \right)
+                \mathcal{W} = \frac{1}{2i} \left( X^{*}\frac{\mathrm{d}X}{\mathrm{d}r_{*}} - X\frac{\mathrm{d}X^{*}}{\mathrm{d}r_{*}} \right) ,
                 \label{eq:wronskian-flux}
             \end{equation}
             is constant throughout the exterior domain. Matching its values at the horizon and at infinity yields an exact relation between the scattering amplitudes:
@@ -578,7 +578,7 @@
 
             An entropy perturbation is a scalar inhomogeneity attached to a fluid element. Unlike vorticity, it has no tensorial structure and hence no geometric compression factors: what is transported is the scalar itself. On a stationary radial background, Eq.~\eqref{eq:entropy-mode-advection} for a single harmonic reduces to
             \begin{equation}
-                \left( -i\omega u^{t}+u^{r}\frac{\mathrm{d}}{\mathrm{d}r} \right)\widetilde{S}_{\ell m}=0
+                \left( -i\omega u^{t}+u^{r}\frac{\mathrm{d}}{\mathrm{d}r} \right)\widetilde{S}_{\ell m}=0,
                 \label{eq:entropy-radial-equation}
             \end{equation}
             and is solved by the same advective phase~\eqref{eq:vortex-advection-phase} as in the vortical sector:
@@ -631,14 +631,14 @@
 
             In the Newtonian limit~\eqref{eq:newtonian-limit} the entropy sector reduces to
             \begin{equation}
-                \frac{D\delta S}{Dt}=0, \qquad \frac{D\delta\rho}{Dt} +\delta\rho\,\boldsymbol{\nabla}\boldsymbol{\cdot}\boldsymbol{v} +\boldsymbol{\nabla}\boldsymbol{\cdot} (\rho\delta\boldsymbol{v})=0,
+                \mathbf{D} \delta S = 0, \qquad \mathbf{D}\delta\rho +\delta\rho\,\boldsymbol{\nabla}\boldsymbol{\cdot}\boldsymbol{v} +\boldsymbol{\nabla}\boldsymbol{\cdot} (\rho\delta\boldsymbol{v})=0,
                 \label{eq:entropy-newtonian-continuity}
             \end{equation}
             \begin{equation}
-                \frac{D\delta\boldsymbol{v}}{Dt} + (\delta\boldsymbol{v}\boldsymbol{\cdot}\boldsymbol{\nabla}) \boldsymbol{v} = -\frac{1}{\rho}\boldsymbol{\nabla}\delta p +\frac{\delta\rho}{\rho^{2}}\boldsymbol{\nabla}p, \qquad \delta p=a^{2}\delta\rho+p\delta S,
+                \mathbf{D}\delta\boldsymbol{v} + (\delta\boldsymbol{v}\boldsymbol{\cdot}\boldsymbol{\nabla}) \boldsymbol{v} = -\frac{1}{\rho}\boldsymbol{\nabla}\delta p +\frac{\delta\rho}{\rho^{2}}\boldsymbol{\nabla}p, \qquad \delta p=a^{2}\delta\rho+p\delta S,
                 \label{eq:entropy-newtonian-euler}
             \end{equation}
-            where $D/Dt=\partial_{t}+\boldsymbol{v}\boldsymbol{\cdot}\boldsymbol{\nabla}$ is the derivative along the unperturbed flow. After spherical harmonic decomposition this system coincides with the entropy-perturbation system of Ref.~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998}, while the entropy itself retains the amplitude $S_{\ell m}$ and the Newtonian limit of the phase in Eq.~\eqref{eq:entropy-advection-solution}.
+            where $\mathbf{D}=\partial_{t}+\boldsymbol{v}\boldsymbol{\cdot}\boldsymbol{\nabla}$ is the derivative along the unperturbed flow. After spherical harmonic decomposition this system coincides with the entropy-perturbation system of Ref.~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998}, while the entropy itself retains the amplitude $S_{\ell m}$ and the Newtonian limit of the phase in Eq.~\eqref{eq:entropy-advection-solution}.
 
             The principal consequences appear in the central asymptotics of the forced response. For the critical supersonic Bondi flow, Eq.~\eqref{eq:bondi-freefall-asymptotics} gives
             \begin{equation}
@@ -701,7 +701,7 @@
 
             The high-frequency limit ties the wave problem to the ray picture of the companion study~\cite{SemyannikovAV_AcousticGeometryAndSoundRayDynamics_2026}. The eikonal relation~\eqref{eq:acoustic-eikonal-relation}, derived in Sec.~\ref{subsec:acoustic-wave-equation}, already identifies acoustic rays as the null bicharacteristics of that effective geometry. The barriers agree as well: for large $\ell$ the leading term of the effective potential~\eqref{eq:effective-potential} is
             \begin{equation}
-                V_{\mathrm{eff}} = \ell(\ell+1)U(r)+O(\ell^{0}), \qquad U(r)=\frac{a^{2}\eta^{rr}}{r^{2}},
+                V_{\mathrm{eff}} = \ell(\ell+1)U(r)+\mathcal{O}(\ell^{0}), \qquad U(r)=\frac{a^{2}\eta^{rr}}{r^{2}},
                 \label{eq:eikonal-capture-barrier}
             \end{equation}
             which is precisely the ray capture barrier whose maximum defines the acoustic photon sphere. The remaining term $\smash{W^{-1/2}\mathrm{d}^{2}\sqrt{W}/\mathrm{d}r_{*}^{2}}$ controls finite-frequency amplitudes and is subleading in the large angular-momentum limit. The wave and ray tortoise coordinates differ globally, but at the horizon they share the same logarithmic behaviour, governed by the same acoustic surface gravity.
