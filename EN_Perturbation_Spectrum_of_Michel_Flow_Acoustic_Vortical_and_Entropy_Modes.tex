@@ -222,14 +222,14 @@
                 h\,\delta u_{\mu} = \left(\delta_{\mu}^{\nu}+u_{\mu}u^{\nu}\right) \partial_{\nu}\delta\varphi.
                 \label{eq:acoustic-fields}
             \end{equation}
-            Substitution of these expressions into the isentropic form of~\eqref{eq:linearized-continuity} reduces the system to a homogeneous wave equation for $\delta\varphi$, which is analyzed below.
+            Substitution of these expressions into the isentropic form of~\eqref{eq:linearized-continuity} reduces the system to a homogeneous wave equation for $\delta\varphi$.
 
             For $\delta S=0$ but $\delta\omega_{\mu\nu}\neq0$, Eq.~\eqref{eq:linearized-euler} reduces to
             \begin{equation}
                 u^{\mu}\delta\omega_{\mu\nu}=0.
                 \label{eq:vortex-frozen}
             \end{equation}
-            Thus, in the isentropic sector ($\delta S=0$), baroclinic generation of vorticity is absent, and the existing vortical perturbation remains frozen into the background flow. Nevertheless, substitution of $w_{\mu}=\partial_{\mu}\delta\varphi+w_{\mu}^{\perp}$ into the continuity equation~\eqref{eq:linearized-continuity} demonstrates that $w_{\mu}^{\perp}$ acts as a source for the acoustic potential; the corresponding forced wave equation is derived below.
+            Thus, in the isentropic sector ($\delta S=0$), baroclinic generation of vorticity is absent, and the existing vortical perturbation remains frozen into the background flow. Nevertheless, substitution of $w_{\mu}=\partial_{\mu}\delta\varphi+w_{\mu}^{\perp}$ into the continuity equation~\eqref{eq:linearized-continuity} demonstrates that $w_{\mu}^{\perp}$ acts as a source for the acoustic potential.
 
             If $\delta S\neq0$, the entropy perturbation is advected along the streamlines,
             \begin{equation}
@@ -241,7 +241,7 @@
                 u^{\mu}\delta\omega_{\mu\nu} = T\,\partial_{\nu}\delta S.
                 \label{eq:entropy-vorticity-source}
             \end{equation}
-            The generated vorticity can, in turn, excite sound through the continuity equation. The corresponding entropy coupling is derived below.
+            The generated vorticity can, in turn, excite sound through the continuity equation.
 
     \section{Acoustic modes and spatial stability}\label{sec:acoustic}
 
@@ -468,7 +468,6 @@
                 |R|^{2}+|T|^{2}=1.
                 \label{eq:flux-conservation}
             \end{equation}
-            This identity serves both as a physical check of the one-dimensional problem and as a control on the numerical accuracy of the integration.
 
             Illustrative results for $a_{\infty}=0.1$ are collected in Table~\ref{tab:acoustic-scattering}. The corresponding acoustic horizons are $r_{\mathrm{a}}=4.38$ for $\gamma=5/3$ and $r_{\mathrm{a}}=14.11$ for $\gamma=4/3$. In the sampled cases the effective potential forms a finite barrier that vanishes at both asymptotic ends, so the scattering is fully described by the pair of coefficients $R$ and $T$.
             \begin{table}[ht]
@@ -491,7 +490,7 @@
                 \end{tabular}
             \end{table}
 
-            The absence of $|R|>1$ is expected for this static, real one-dimensional problem and confirms the numerical implementation; it is not, by itself, a proof against complex-frequency instabilities. Likewise, positivity of the sampled potentials supports the exterior stability picture only over the tested parameters. A systematic parameter survey and a direct comparison with the quasi-normal spectrum obtained in Ref.~\cite{ChaverraE_MoralesMD_SarbachO_QuasinormalAcousticOscillationsInTheMichelFlow_2015} are deferred to future work.
+            The absence of $|R|>1$ is expected for this static, real one-dimensional problem; it is not, by itself, a proof against complex-frequency instabilities. A systematic parameter survey and a direct comparison with the quasi-normal spectrum obtained in Ref.~\cite{ChaverraE_MoralesMD_SarbachO_QuasinormalAcousticOscillationsInTheMichelFlow_2015} are deferred to future work.
 
     \section{Vortical modes}\label{sec:vortical}
 
@@ -687,13 +686,13 @@
                 \end{tabular}
             \end{table}
 
-            The common relativistic statement is therefore narrower, but also cleaner, than a blanket assertion of stability. The physical Michel solution supplies a regular acoustic-horizon boundary at a finite radius and causally isolates the supersonic shell. The homogeneous acoustic problem is regular there, and regular vortical or entropy data provide regular sources for it. Thus the central endpoint responsible for the Bondi power laws is absent from the externally accessible boundary-value problem for all three sectors. This conclusion complements, rather than replaces, temporal energy estimates and quasi-normal-mode analyses.
+            The common relativistic statement is therefore narrower, but also more restrictive, than a blanket assertion of stability. The physical Michel solution supplies a regular acoustic-horizon boundary at a finite radius and causally isolates the supersonic shell. The homogeneous acoustic problem is regular there, and regular vortical or entropy data provide regular sources for it. Thus the central endpoint responsible for the Bondi power laws is absent from the externally accessible boundary-value problem for all three sectors. This conclusion complements, rather than replaces, temporal energy estimates and quasi-normal-mode analyses.
 
         \subsection{Dependence on the equation of state}\label{subsec:parameter-dependence}
 
             The equation of state enters the spectrum along two different routes. First, the index $\gamma$ governs the Newtonian power laws by which central growth is diagnosed: the radial acoustic exponent~\eqref{eq:acoustic-critical-radial} vanishes at $\gamma=5/3$, where the supersonic background asymptotics~\eqref{eq:bondi-freefall-asymptotics} themselves also cease to hold; the non-radial acoustic and vortical exponents are negative throughout $1<\gamma\leq5/3$; the entropy response of the critical flow, by contrast, stays finite across that whole interval. Second, the pair $(\gamma,a_{\infty})$ already fixes the entire Michel background, and with it the location of the acoustic horizon, the acoustic tortoise coordinate, and both terms of the effective potential~\eqref{eq:effective-potential}. These wave quantities cannot be inferred from the Newtonian exponents alone.
 
-            This distinction is visible in the two backgrounds of Sec.~\ref{subsec:acoustic-numerics}. At $a_{\infty}=0.1$ the horizon of the $\gamma=5/3$ flow sits at $r_{\mathrm{a}}=4.38$, whereas for $\gamma=4/3$ it lies three times farther out, at $r_{\mathrm{a}}=14.11$; nevertheless, in both cases the effective potential forms a finite barrier, the flux is conserved, and $|R|^{2}\leq1$. Increasing $\ell$ strengthens the centrifugal part of the barrier and raises the low-frequency reflection, while modes with $\omega^{2}$ well above the barrier maximum are transmitted almost without reflection. The frequencies in Table~\ref{tab:acoustic-scattering} are chosen on the scale of each background separately, so they verify each scattering problem but do not yet constitute a controlled comparison of reflection as a function of $\gamma$.
+            This distinction is visible in the two backgrounds of Sec.~\ref{subsec:acoustic-numerics}. At $a_{\infty}=0.1$ the horizon of the $\gamma=5/3$ flow sits at $r_{\mathrm{a}}=4.38$, whereas for $\gamma=4/3$ it lies three times farther out, at $r_{\mathrm{a}}=14.11$; nevertheless, in both cases the effective potential forms a finite barrier, the flux is conserved, and $|R|^{2}\leq1$. Increasing $\ell$ strengthens the centrifugal part of the barrier and raises the low-frequency reflection, while modes with $\omega^{2}$ well above the barrier maximum are transmitted almost without reflection.
 
             What does not depend on the parameters is the conclusion about the regularity of the inner boundary: it holds for every transonic Michel solution with finite $r_{\mathrm{a}}$. The quantitative amplification of a perturbation before horizon crossing is a separate question, set by the full radial profiles rather than by $r_{\mathrm{a}}$ alone; in particular, both the limit $a_{\infty}\rightarrow0$ and the removal of the gravitational radius are singular limits of the comparison with Bondi flow. A systematic map of barrier heights, forced responses, and scattering coefficients over the $(\gamma,a_{\infty})$ plane should therefore extend the calculation presented here, rather than follow from it automatically.
 
