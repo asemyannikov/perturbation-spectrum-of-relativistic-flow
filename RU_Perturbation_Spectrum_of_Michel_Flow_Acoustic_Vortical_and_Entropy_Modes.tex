@@ -437,7 +437,7 @@
                 \ell\neq0: \quad \frac{\delta\rho}{\rho} \sim r^{-1/2}, \qquad \frac{\delta v_{\mathrm{rad}}}{a} \sim r^{(3-3\gamma)/4}, \qquad \frac{\delta v_{\mathrm{pol}}}{a} \sim r^{(3\gamma-7)/4}.
                 \label{eq:acoustic-critical-nonradial}
             \end{equation}
-            Для $1<\gamma<5/3$ все три показателя в~\eqref{eq:acoustic-critical-nonradial} отрицательны, тогда как при $\gamma=5/3$ сами сверхзвуковые фоновые асимптотики~\eqref{eq:bondi-freefall-asymptotics} перестают выполняться: центральное число Маха лишь приближается к единице, как показывает зелёная кривая на рис.~\ref{fig:mach-topology}(a).
+            Для $1<\gamma<5/3$ все три показателя в~\eqref{eq:acoustic-critical-nonradial} отрицательны, тогда как при $\gamma=5/3$ сами сверхзвуковые фоновые асимптотики~\eqref{eq:bondi-freefall-asymptotics} перестают выполняться: центральное число Маха лишь приближается к единице, как показывает зелёная кривая на рис.~\ref{fig:mach-topology}a.
 
         \subsection{Пространственная устойчивость и регуляризация горизонтом}\label{subsec:acoustic-stability}
 
@@ -533,7 +533,7 @@
                 \left(\frac{\mathrm{d}r}{\mathrm{d}t}\right)_{\mathrm{v}} = \frac{u^{r}}{u^{t}} = \frac{\upsilon}{\vartheta} = -Vf<0,
                 \label{eq:vortex-characteristic}
             \end{equation}
-            где $V=-\upsilon/\sqrt{f+\upsilon^{2}}$ --- физическая скорость внутрь. Следовательно, завихренность имеет единственную материальную характеристику, направленную внутрь повсюду: в отличие от звука, у неё нет встречно распространяющейся ветви. Вихрь, созданный снаружи акустического горизонта, переносится потоком через него, тогда как завихренность, уже находящаяся внутри сверхзвуковой оболочки $1<r<r_{\mathrm{a}}$, никогда не может вернуться во внешнюю область. Контраст проиллюстрирован на рис.~\ref{fig:causal-structure}(b): мировые линии жидкости (чёрные) пересекают горизонт внутрь из любого радиуса испускания, тогда как исходящая звуковая ветвь замораживается там.
+            где $V=-\upsilon/\sqrt{f+\upsilon^{2}}$ --- физическая скорость внутрь. Следовательно, завихренность имеет единственную материальную характеристику, направленную внутрь повсюду: в отличие от звука, у неё нет встречно распространяющейся ветви. Вихрь, созданный снаружи акустического горизонта, переносится потоком через него, тогда как завихренность, уже находящаяся внутри сверхзвуковой оболочки $1<r<r_{\mathrm{a}}$, никогда не может вернуться во внешнюю область. Контраст проиллюстрирован на рис.~\ref{fig:causal-structure}b: мировые линии жидкости (чёрные) пересекают горизонт внутрь из любого радиуса испускания, тогда как исходящая звуковая ветвь замораживается там.
 
             Фон Мишеля и порождаемое им отображение потока гладкие при $r=r_{\mathrm{a}}>1$: подынтегральное выражение $\vartheta/\upsilon$ в~\eqref{eq:vortex-advection-phase} конечно, поскольку $\upsilon_{\mathrm{a}}\neq0$, а для вещественного $\omega$ сама фаза имеет единичный модуль. Поэтому уравнение~\eqref{eq:vorticity-lie-dragged} не порождает степенной сингулярности на горизонте, и вместе с вынужденным откликом относительные амплитуды стремятся к конечным значениям:
             \begin{equation}
@@ -558,7 +558,7 @@
             \end{equation}
             Здесь $\delta\boldsymbol{q}$ --- вектор завихренности возмущения, а $\boldsymbol{v}$ --- скорость фонового потока. Тогда уравнение~\eqref{eq:vorticity-lie-dragged} принимает вид
             \begin{equation}
-                \partial_{t}\delta\boldsymbol{q} + (\boldsymbol{v}\boldsymbol{\cdot}\boldsymbol{\nabla}) \delta\boldsymbol{q} - (\delta\boldsymbol{q}\boldsymbol{\cdot}\boldsymbol{\nabla}) \boldsymbol{v} + \delta\boldsymbol{q}\, (\boldsymbol{\nabla}\boldsymbol{\cdot}\boldsymbol{v}) = 0.
+                \partial_{t}\delta\boldsymbol{q} + (\boldsymbol{v}\cdot\boldsymbol{\nabla}) \delta\boldsymbol{q} - (\delta\boldsymbol{q}\cdot\boldsymbol{\nabla}) \boldsymbol{v} + \delta\boldsymbol{q}\, (\boldsymbol{\nabla}\cdot\boldsymbol{v}) = 0.
                 \label{eq:vorticity-transport-vector}
             \end{equation}
             Для радиального фона $\boldsymbol{v}=\upsilon\,\boldsymbol{e}_{r}$ уравнение~\eqref{eq:vorticity-transport-vector} совпадает с уравнением завихренности из~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998}; следовательно, вытекающие отсюда следствия для течения Бонди переносятся из этой работы.
@@ -634,14 +634,14 @@
 
             В ньютоновском пределе~\eqref{eq:newtonian-limit} энтропийный сектор сводится к виду
             \begin{equation}
-                \mathbf{D}\delta S = 0, \qquad \mathbf{D}\delta\rho +\delta\rho\,\boldsymbol{\nabla}\boldsymbol{\cdot}\boldsymbol{v} +\boldsymbol{\nabla}\boldsymbol{\cdot} (\rho\delta\boldsymbol{v})=0,
+                \mathbf{D} \delta S = 0, \qquad \mathbf{D}\delta\rho +\delta\rho\,\boldsymbol{\nabla}\cdot\boldsymbol{v} +\boldsymbol{\nabla}\cdot (\rho\delta\boldsymbol{v})=0,
                 \label{eq:entropy-newtonian-continuity}
             \end{equation}
             \begin{equation}
-                \mathbf{D}\delta\boldsymbol{v} + (\delta\boldsymbol{v}\boldsymbol{\cdot}\boldsymbol{\nabla}) \boldsymbol{v} = -\frac{1}{\rho}\boldsymbol{\nabla}\delta p +\frac{\delta\rho}{\rho^{2}}\boldsymbol{\nabla}p, \qquad \delta p=a^{2}\delta\rho+p\delta S,
+                \mathbf{D}\delta\boldsymbol{v} + (\delta\boldsymbol{v}\cdot\boldsymbol{\nabla}) \boldsymbol{v} = -\frac{1}{\rho}\boldsymbol{\nabla}\delta p +\frac{\delta\rho}{\rho^{2}}\boldsymbol{\nabla}p, \qquad \delta p=a^{2}\delta\rho+p\delta S,
                 \label{eq:entropy-newtonian-euler}
             \end{equation}
-            где $\mathbf{D}=\partial_{t}+\boldsymbol{v}\boldsymbol{\cdot}\boldsymbol{\nabla}$ --- производная вдоль невозмущённого потока. После разложения по сферическим гармоникам эта система совпадает с системой энтропийных возмущений из~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998}, тогда как сама энтропия сохраняет амплитуду $S_{\ell m}$ и ньютоновский предел фазы из~\eqref{eq:entropy-advection-solution}.
+            где $\mathbf{D}=\partial_{t}+\boldsymbol{v}\cdot\boldsymbol{\nabla}$ --- производная вдоль невозмущённого потока. После разложения по сферическим гармоникам эта система совпадает с системой энтропийных возмущений из~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998}, тогда как сама энтропия сохраняет амплитуду $S_{\ell m}$ и ньютоновский предел фазы из~\eqref{eq:entropy-advection-solution}.
 
             Главные следствия проявляются в центральных асимптотиках вынужденного отклика. Для критического сверхзвукового течения Бонди~\eqref{eq:bondi-freefall-asymptotics} даёт
             \begin{equation}
