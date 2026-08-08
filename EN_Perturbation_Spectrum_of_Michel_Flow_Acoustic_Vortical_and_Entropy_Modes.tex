@@ -38,9 +38,9 @@
 
         These lines of research have remained disjoint: the relativistic treatments address exclusively the acoustic (potential) sector, whereas the full spatial-stability problem for all three mode families has been solved only in the Newtonian, shock-free case. A general perturbation of a perfect fluid carries vorticity and entropy degrees of freedom, which are advected by the background flow and can source the acoustic response. In the present work, the Newtonian spatial-stability analysis~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998} is carried over to the relativistic Michel flow, treating the acoustic, vortical, and entropy sectors within a single framework.
 
-        The causal geometry of this background and the high-frequency dynamics of its sound rays were developed in a companion study~\cite{SemyannikovAV_AcousticGeometryAndSoundRayDynamics_2026}. The present work relies on the same Michel background and normalization, but extends the analysis beyond the geometric-optics limit to the full finite-frequency perturbation system, including the degrees of freedom that do not propagate on the acoustic null cone. From the companion study, the acoustic metric and the Michel integrals are imported; the sonic-point conditions and the identification $r_{\mathrm{a}}=r_{\mathrm{c}}$ are restated in Sec.~\ref{subsec:michel-background}.
+        The causal geometry of this background and the high-frequency dynamics of its sound rays were developed in a companion study~\cite{SemyannikovAV_AcousticGeometryAndSoundRayDynamics_2026}. The present work relies on the same Michel background and normalization, but extends the analysis beyond the geometric-optics limit to the full finite-frequency perturbation system, including the degrees of freedom that do not propagate on the acoustic null cone. The acoustic metric and the Michel integrals follow the conventions established in the companion study~\cite{SemyannikovAV_AcousticGeometryAndSoundRayDynamics_2026}; the sonic-point conditions and the identification $r_{\mathrm{a}}=r_{\mathrm{c}}$ are restated in Sec.~\ref{subsec:michel-background}.
 
-        A common description of all three mode families is developed. The linearized continuity, Euler (vorticity form), and entropy-advection equations on the Michel background are derived, and the acoustic, vortical, and entropy sectors are classified. The acoustic sector is reduced to a one-dimensional Schr\"odinger-type equation and validated against the scalar Schwarzschild and Newtonian limits. The coincidence of the sonic point with the acoustic horizon is established, and the horizon is shown to replace the Newtonian central endpoint, yielding a purely imaginary non-trivial Frobenius exponent. The central result is obtained: the acoustic horizon regularizes the externally accessible spatial problem and removes the central power-law mechanism of the Newtonian non-radial instability. The argument is extended to the advected vortical and entropy sectors and to the baroclinic coupling by which entropy sources sound and vorticity, with the Bondi limit recovered in each case. Finally, stability is confirmed numerically through the acoustic scattering problem, verifying flux conservation and the absence of superradiance.
+        In the present work, the Newtonian spatial-stability analysis~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998} is carried over to the relativistic Michel flow, treating the acoustic, vortical, and entropy sectors within a single acoustic-geometry framework. The central result is that the acoustic horizon regularizes the externally accessible spatial problem and removes the central power-law mechanism of the Newtonian non-radial instability. This regularization is established for the potential acoustic sector, extended to the advected vortical and entropy sectors, and confirmed numerically through the acoustic scattering problem.
 
     \section{Michel background and linear perturbation system}\label{sec:background}
 
@@ -70,7 +70,7 @@
             \end{equation}
             where $a$ is the local sound speed in units of $c$. The equation of state is taken to be polytropic,
             \begin{equation}
-                p = K(S)n^{\gamma}, \qquad h = \frac{\gamma-1}{\gamma-1-a^{2}}.
+                p = K(S)n^{\gamma}, \qquad h = \frac{\gamma-1}{(\gamma-1)-a^{2}}.
                 \label{eq:polytropic-closure}
             \end{equation}
             A homentropic Michel solution is thus fixed by the adiabatic index $\gamma$ and the asymptotic sound speed $a_{\infty}$.
@@ -212,7 +212,7 @@
             \end{table}
             This is the relativistic form of the acoustic--vortical--entropy classification familiar from compressible flow~\cite{KovasznayLSG_TurbulenceInSupersonicFlow_1953}.
 
-            For acoustic perturbations, $\delta\omega_{\mu\nu}=0$, implying that locally $w_{\mu}=\partial_{\mu}\delta\varphi$. On the other hand, $w_{\mu}=h\,\delta u_{\mu}+u_{\mu}\delta h$. Contraction with $u^{\mu}$ and the use of~\eqref{eq:velocity-orthogonality} yield
+            For acoustic perturbations, $\delta\omega_{\mu\nu}=0$, implying that locally $w_{\mu}=\partial_{\mu}\delta\varphi$. Using the definition~\eqref{eq:perturbed-momentum}, contraction with $u^{\mu}$ and the use of~\eqref{eq:velocity-orthogonality} yield
             \begin{equation}
                 \delta h=-u^{\mu}\partial_{\mu}\delta\varphi.
                 \label{eq:acoustic-enthalpy}
@@ -229,7 +229,7 @@
                 u^{\mu}\delta\omega_{\mu\nu}=0.
                 \label{eq:vortex-frozen}
             \end{equation}
-            Thus, in the isentropic sector ($\delta S=0$), baroclinic generation of vorticity is absent, and the existing vortical perturbation remains frozen into the background flow. Nevertheless, substitution of $w_{\mu}=\partial_{\mu}\delta\varphi+w_{\mu}^{\perp}$ into the continuity equation~\eqref{eq:linearized-continuity} demonstrates that $w_{\mu}^{\perp}$ acts as a source for the acoustic potential.
+            Thus, in the isentropic sector ($\delta S=0$), baroclinic generation of vorticity is absent, and the existing vortical perturbation remains frozen into the background flow. Nevertheless, substituting the decomposition~\eqref{eq:helmholtz-decomposition} into the continuity equation~\eqref{eq:linearized-continuity} demonstrates that $w_{\mu}^{\perp}$ acts as a source for the acoustic potential.
 
             If $\delta S\neq0$, the entropy perturbation is advected along the streamlines,
             \begin{equation}
@@ -281,12 +281,12 @@
                 \delta\widetilde{\varphi}(r)=\exp\left(i\omega\int^{r} \frac{\eta^{rt}}{\eta^{rr}}\,\mathrm{d}r'\right)\varrho(r).
                 \label{eq:phase-transformation}
             \end{equation}
-            Using the exact identity~\eqref{eq:core-determinant},
+            The acoustic core satisfies the exact identity
             \begin{equation}
-                \eta^{tt}\eta^{rr}-(\eta^{rt})^{2}=-a^{-2},
+                \eta^{tt}\eta^{rr}-(\eta^{rt})^{2}=-a^{-2}.
                 \label{eq:core-determinant}
             \end{equation}
-            Eq.~\eqref{eq:radial-master-equation} becomes the real self-adjoint equation
+            Using~\eqref{eq:core-determinant}, Eq.~\eqref{eq:radial-master-equation} becomes the real self-adjoint equation
             \begin{equation}
                 \left(P\eta^{rr}\varrho'\right)' + \left[ \omega^{2}\frac{P}{a^{2}\eta^{rr}} -\Omega^{2}\ell(\ell+1) \right]\varrho=0.
                 \label{eq:sturm-liouville}
@@ -308,7 +308,7 @@
             \end{equation}
             The first term is the generalized centrifugal barrier: it is proportional to $\ell(\ell+1)$ and coincides with the ray capture barrier in the eikonal limit of large angular momentum. The second term is generated by radial variations of the sound speed, density, and enthalpy through the weight $W$; it controls finite-frequency amplitudes and is absent from geometric optics.
 
-            The reduction is independently checked in the vacuum limit. If the fluid response is switched off by setting $a\rightarrow1$, $\upsilon\rightarrow0$, and $\Omega\rightarrow\mathrm{const}$, the acoustic geometry collapses to the Schwarzschild geometry: $\eta^{rr}\rightarrow f$, $\mathrm{d}r_{*}/\mathrm{d}r\rightarrow f^{-1}$, and $W\propto r^{2}$. The effective potential then becomes
+            In the vacuum limit, the fluid response is switched off by setting $a\rightarrow1$, $\upsilon\rightarrow0$, and $\Omega\rightarrow\mathrm{const}$, and the acoustic geometry collapses to the Schwarzschild geometry: $\eta^{rr}\rightarrow f$, $\mathrm{d}r_{*}/\mathrm{d}r\rightarrow f^{-1}$, and $W\propto r^{2}$. The effective potential then becomes
             \begin{equation}
                 V_{\mathrm{eff}} \longrightarrow f\left[ \frac{\ell(\ell+1)}{r^{2}}+\frac{1}{r^{3}} \right],
                 \label{eq:scalar-schwarzschild-potential}
@@ -342,7 +342,7 @@
             \end{equation}
             Here $A_{\mathrm{tr}}$ is the amplitude of the wave transmitted through the acoustic horizon.
 
-            The local behavior of the original radial amplitude $\delta\widetilde{\varphi}$ can also be obtained directly from Eq.~\eqref{eq:radial-master-equation}. The simple zero of $\eta^{rr}$ makes the coefficient of the highest derivative vanish linearly,
+            Directly from Eq.~\eqref{eq:radial-master-equation}, the simple zero of $\eta^{rr}$ makes the coefficient of the highest derivative vanish linearly,
             \begin{equation}
                 A=A_{1}x+\mathcal{O}(x^{2}), \qquad A_{1}=r_{\mathrm{a}}^{2}\Omega_{\mathrm{a}}^{2}q_{1}.
                 \label{eq:horizon-coefficient-A1}
@@ -386,7 +386,7 @@
 
         \subsection{Newtonian limit and Bondi asymptotics}\label{subsec:newtonian-bondi-acoustic}
 
-            An independent check of the reduction is provided by the Newtonian limit, which simultaneously connects the exterior Michel problem to the Bondi problem. In this limit,
+            In the Newtonian limit, which simultaneously connects the exterior Michel problem to the Bondi problem,
             \begin{equation}
                 f\rightarrow1,\qquad h\rightarrow1,\qquad a\ll1,\qquad |\upsilon|\ll1, \qquad \frac{|\upsilon|}{a}=\mathcal{O}(1), \qquad \Omega^{2}\rightarrow\rho,
                 \label{eq:newtonian-limit}
@@ -442,7 +442,7 @@
 
             In the Michel flow the domain is arranged differently. A perturbation arriving from infinity meets not a point singularity but the acoustic horizon $r_{\mathrm{a}}$, which serves as the inner boundary. By Eq.~\eqref{eq:michel-acoustic-horizon-asymptotics}, under the physical boundary condition all relative amplitudes approach finite values there, and they do so independently of $\ell$: the centrifugal part of the effective potential vanishes at the horizon, so no singular amplification arises at the inner boundary.
 
-            This yields a precise statement about the exterior domain: an acoustic perturbation arriving from infinity has a regular scattering solution throughout $r_{\mathrm{a}}\le r<\infty$, and the central power-law mechanism of the Newtonian problem is absent there. A disturbance created in the supersonic shell $1<r<r_{\mathrm{a}}$, in turn, is causally unable to return outward through the acoustic horizon at $r=r_{\mathrm{a}}$. This removal of the Newtonian singularity, together with its causal isolation, is referred to as \emph{horizon regularization} of the spatial problem. The result complements the temporal-stability and quasi-normal analyses carried out in Refs.~\cite{MoncriefV_StabilityOfStationarySphericalAccretionOntoASchwarzschildBlackHole_1980,ChaverraE_MoralesMD_SarbachO_QuasinormalAcousticOscillationsInTheMichelFlow_2015}: the same exterior domain is confronted here with the spatial criterion set out in Ref.~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998}.
+            An acoustic perturbation arriving from infinity has a regular scattering solution throughout $r_{\mathrm{a}}\le r<\infty$, and the central power-law mechanism of the Newtonian problem is absent there. A disturbance created in the supersonic shell $1<r<r_{\mathrm{a}}$, in turn, is causally unable to return outward through the acoustic horizon at $r=r_{\mathrm{a}}$. This removal of the Newtonian singularity, together with its causal isolation, is referred to as \emph{horizon regularization} of the spatial problem. The result complements the temporal-stability and quasi-normal analyses carried out in Refs.~\cite{MoncriefV_StabilityOfStationarySphericalAccretionOntoASchwarzschildBlackHole_1980,ChaverraE_MoralesMD_SarbachO_QuasinormalAcousticOscillationsInTheMichelFlow_2015}: the same exterior domain is confronted here with the spatial criterion set out in Ref.~\cite{KovalenkoIG_EreminMA_SpatialInstabilityOfSphericalAccretion_1998}.
 
             This statement should not be confused either with a proof that all perturbations remain bounded down to the gravitational horizon, or with a general proof of temporal mode stability. The former would require a horizon-penetrating, freely falling description of the supersonic region, the latter an energy estimate or a complex-frequency analysis; both lie outside the spatial scattering problem considered here. Nor is the protection uniform in $a_{\infty}$: as $a_{\infty}\rightarrow0$ the horizon recedes, $r_{\mathrm{a}}\rightarrow\infty$, the exterior domain expands into the Newtonian regime, and the point-mass spatial problem is recovered. In the same way, if $r_{\mathrm{g}}$ is switched off, the inner boundary disappears along with the horizon, and the problem is once again closed by the singularity of Eq.~\eqref{eq:kovalenko-eremin-limit}.
 
@@ -460,7 +460,7 @@
             \end{equation}
             Because the effective potential is real, Eq.~\eqref{eq:schrodinger-equation} implies conservation of flux. The associated Wronskian
             \begin{equation}
-                \mathcal{W} = \frac{1}{2i} \left( X^{*}\frac{\mathrm{d}X}{\mathrm{d}r_{*}} - X\frac{\mathrm{d}X^{*}}{\mathrm{d}r_{*}} \right) ,
+                \mathcal{W} = \frac{1}{2i} \left( X^{*}\frac{\mathrm{d}X}{\mathrm{d}r_{*}} - X\frac{\mathrm{d}X^{*}}{\mathrm{d}r_{*}} \right),
                 \label{eq:wronskian-flux}
             \end{equation}
             is constant throughout the exterior domain. Matching its values at the horizon and at infinity yields an exact relation between the scattering amplitudes:
@@ -510,12 +510,12 @@
             \end{equation}
             The remaining radial factors merely record the stretching and compression of the flow tube. Two independent polarizations survive on the sphere. For $\ell=0$ no vortical degrees of freedom remain: spherical symmetry allows only the component $\delta\omega_{tr}$, and Eq.~\eqref{eq:vortex-frozen} sets it to zero.
 
-            Although $\delta\omega$ itself is transported autonomously, the observable perturbation is not. For $\delta S=0$, Eq.~\eqref{eq:perturbed-momentum} expresses the enthalpy and velocity in terms of $w_{\mu}$:
+            Although $\delta\omega$ itself is transported autonomously, the observable perturbation is not. For $\delta S=0$, the definition~\eqref{eq:perturbed-momentum} expresses the enthalpy and velocity in terms of $w_{\mu}$:
             \begin{equation}
                 \delta h = -u^{\mu}w_{\mu}, \qquad h\,\delta u_{\mu} = \bigl(\delta_{\mu}^{\nu}+u_{\mu}u^{\nu}\bigr)w_{\nu}.
                 \label{eq:vortical-enthalpy-velocity}
             \end{equation}
-            After splitting $w_{\mu}$ into potential and vortical parts, $w_{\mu}=\partial_{\mu}\delta\varphi+w_{\mu}^{\perp}$, and substituting into the continuity equation~\eqref{eq:linearized-continuity}, the forced acoustic equation is obtained:
+            After splitting the momentum perturbation according to~\eqref{eq:helmholtz-decomposition} and substituting into the continuity equation~\eqref{eq:linearized-continuity}, the forced acoustic equation is obtained:
             \begin{equation}
                 \nabla_{\mu} \left( \Omega^{2}\eta^{\mu\nu} \partial_{\nu}\delta\varphi \right) = - \nabla_{\mu} \left( \Omega^{2}\eta^{\mu\nu}w_{\nu}^{\perp} \right).
                 \label{eq:vortical-forced-wave}
@@ -610,7 +610,7 @@
             \end{equation}
             where $\mathcal{L}_{u}$ is the Lie derivative along the background flow and $\wedge$ the antisymmetric exterior product. The right-hand side is the relativistic baroclinic source: vorticity is generated wherever the gradients of temperature and entropy fail to be parallel. On a spherical background $\mathrm{d}T$ is radial, so the rotational part of the source is nonzero only for $\ell\neq0$, when $\mathrm{d}\delta S$ has an angular component. A purely radial entropy perturbation can force compression, but it cannot generate spatial vorticity.
 
-            The acoustic link proceeds through the same momentum decomposition $w_{\mu}=\partial_{\mu}\delta\varphi+w_{\mu}^{\perp}$ and the same relations~\eqref{eq:vortical-enthalpy-velocity} as in the vortical sector. The continuity equation then gives
+            The acoustic link proceeds through the momentum decomposition~\eqref{eq:helmholtz-decomposition} and relations~\eqref{eq:vortical-enthalpy-velocity} as in the vortical sector. The continuity equation then gives
             \begin{equation}
                 \nabla_{\mu} \left( \Omega^{2}\eta^{\mu\nu}\partial_{\nu}\delta\varphi \right) = - \nabla_{\mu} \left( \Omega^{2}\eta^{\mu\nu}w_{\nu}^{\perp} \right) - \nabla_{\mu} \left( n\chi u^{\mu}\delta S \right).
                 \label{eq:entropy-forced-wave-general}
