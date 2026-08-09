@@ -96,7 +96,7 @@
             \end{equation}
             The acoustic horizon $r=r_{\mathrm{a}}$, defined by the condition $\eta^{rr}(r_{\mathrm{a}})=0$, coincides with the sonic critical point, $r_{\mathrm{a}}=r_{\mathrm{c}}$, as established in~\cite{SemyannikovAV_AcousticGeometryAndSoundRayDynamics_2026}. The supersonic shell $1<r<r_{\mathrm{a}}$ is therefore located inside the acoustic horizon. For a cold asymptotic gas ($a_{\infty}\ll1$), the horizon lies far out in the Newtonian region, $r_{\mathrm{a}}\sim a_{\infty}^{-2}\gg1$, and migrates towards the black hole as $a_{\infty}$ grows. As the surface past which no acoustic signal can return, it sets the natural inner boundary of the perturbation problem.
 
-            The causal structure fixing this boundary is illustrated in Fig.~\ref{fig:causal-structure}. From any emission event both sound characteristics are emitted. Inside the supersonic shell both branches point inward, so the region of influence never leaves the horizon. Outside the horizon, the outgoing branch escapes but freezes linearly in the distance to the horizon. This freezing is the same in both flows and produces the same logarithmic stretching set by the surface gravity $\kappa$. What differs is the inner end. For Bondi flow the point mass itself stands behind the acoustic horizon, and the sound rays together with the fluid worldlines reach $r=0$ in finite time. For Michel flow the inner end is the gravitational horizon: the turn of the curves towards the vertical as $r\rightarrow r_{\mathrm{g}}$ is the Schwarzschild coordinate singularity rather than a physical freezing, but it is precisely what makes the coordinate infall time infinite. Replacing the point mass by a black hole removes the inner boundary along with it.
+            The causal structure fixing this boundary is illustrated in Fig.~\ref{fig:causal-structure}. From any emission event both sound characteristics are emitted. Inside the supersonic shell both branches point inward, so the region of influence never leaves the horizon. Outside the horizon, the outgoing branch escapes but freezes linearly in the distance to the horizon. This freezing is the same in both flows and produces the same logarithmic stretching set by the surface gravity $\kappa$. The distinction lies in the inner boundary. For Bondi flow the point mass itself resides behind the acoustic horizon, and the sound rays together with the fluid worldlines reach $r=0$ in finite time. For Michel flow the inner end is the gravitational horizon: the turn of the curves towards the vertical as $r\rightarrow r_{\mathrm{g}}$ is the Schwarzschild coordinate singularity rather than a physical freezing, but it is precisely what makes the coordinate infall time infinite. Replacing the point mass by a black hole removes the inner boundary along with it.
 
             \begin{figure}[!tb]
                 \centering
@@ -135,7 +135,7 @@
                 \label{eq:velocity-orthogonality}
             \end{equation}
 
-            The thermodynamic perturbations are not all independent. Since the perturbed flow carries entropy, the density is varied along both the enthalpy and the entropy directions,
+            The thermodynamic perturbations are not all independent. Since the perturbed flow carries entropy, the density perturbation decomposes along both the enthalpy and the entropy directions,
             \begin{equation}
                 \delta n = \frac{n}{ha^{2}}\,\delta h +\left(\frac{\partial n}{\partial S}\right)_{h}\delta S = n\left(\frac{\delta h}{ha^{2}}+\chi\,\delta S\right),
                 \label{eq:thermodynamic-perturbation}
@@ -291,7 +291,7 @@
                 \left(P\eta^{rr}\varrho'\right)' + \left[ \omega^{2}\frac{P}{a^{2}\eta^{rr}} -\Omega^{2}\ell(\ell+1) \right]\varrho=0.
                 \label{eq:sturm-liouville}
             \end{equation}
-            In the exterior region, where $\eta^{rr}>0$, Eq.~\eqref{eq:sturm-liouville} is cast into Schr\"odinger form by introducing the wave acoustic tortoise coordinate $r_{*}$ and the master variable $X$, a rescaled version of the radial function $\varrho$:
+            In the exterior region, where $\eta^{rr}>0$, Eq.~\eqref{eq:sturm-liouville} is cast into Schr\"odinger form by introducing the wave tortoise coordinate $r_{*}$ and the master variable $X$, a rescaled version of the radial function $\varrho$:
             \begin{equation}
                 \frac{\mathrm{d}r_{*}}{\mathrm{d}r} = \frac{1}{a\eta^{rr}}, \qquad X\equiv\sqrt{W}\,\varrho, \qquad W\equiv\frac{r^{2}\Omega^{2}}{a}.
                 \label{eq:tortoise-rescaling}
@@ -610,7 +610,7 @@
             \end{equation}
             where $\mathcal{L}_{u}$ is the Lie derivative along the background flow and $\wedge$ the antisymmetric exterior product. The right-hand side is the relativistic baroclinic source: vorticity is generated wherever the gradients of temperature and entropy fail to be parallel. On a spherical background $\mathrm{d}T$ is radial, so the rotational part of the source is nonzero only for $\ell\neq0$, when $\mathrm{d}\delta S$ has an angular component. A purely radial entropy perturbation can force compression, but it cannot generate spatial vorticity.
 
-            The acoustic link proceeds through the momentum decomposition~\eqref{eq:helmholtz-decomposition} and relations~\eqref{eq:vortical-enthalpy-velocity} as in the vortical sector. The continuity equation then gives
+            The acoustic coupling proceeds via the momentum decomposition~\eqref{eq:helmholtz-decomposition} and relations~\eqref{eq:vortical-enthalpy-velocity}, exactly as in the vortical sector. The continuity equation then gives
             \begin{equation}
                 \nabla_{\mu} \left( \Omega^{2}\eta^{\mu\nu}\partial_{\nu}\delta\varphi \right) = - \nabla_{\mu} \left( \Omega^{2}\eta^{\mu\nu}w_{\nu}^{\perp} \right) - \nabla_{\mu} \left( n\chi u^{\mu}\delta S \right).
                 \label{eq:entropy-forced-wave-general}
